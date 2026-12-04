@@ -30,6 +30,7 @@ A robustness check with a second BRAF inhibitor, dabrafenib, showed the same pat
 .
 ├── README.md                      This file
 ├── analysis.ipynb                 Full analysis pipeline (R)
+├── writeup.pdf   
 ├── results/
 │   ├── figure1.png                Figure 1 (display item for the write-up)
 │   └── summary_stats.csv          All statistical test results
