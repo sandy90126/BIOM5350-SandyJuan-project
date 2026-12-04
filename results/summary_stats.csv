@@ -1,0 +1,6 @@
+analysis,statistic,p_value
+"H1: encorafenib AUC, colorectal vs melanoma (Mann-Whitney)",96,0.15039528047036393
+"H2: EGFR expression, colorectal vs melanoma (Mann-Whitney)",114,0.013368027967583029
+H3: EGFR vs encorafenib AUC (Spearman),0.09567448680351907,0.6011513930507439
+"Check: dabrafenib AUC, colorectal vs melanoma (Mann-Whitney)",112,0.0855122107494024
+Check: EGFR vs dabrafenib AUC (Spearman),0.21176470588235297,0.22113270449581246
